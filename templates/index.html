@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assessment Recommendation Engine</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 50px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+        textarea {
+            width: 400px;
+            height: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+        }
+        #results {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Assessment Recommendation Engine</h1>
+
+<textarea id="query" placeholder="Enter job role or skills..."></textarea>
+<br>
+<button onclick="getRecommendations()">Get Recommendations</button>
+
+<div id="results"></div>
+
+<script>
+async function getRecommendations() {
+    const query = document.getElementById("query").value;
+
+    const response = await fetch("/recommend", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ query: query })
+    });
+
+    const data = await response.json();
+
+    let output = "<h3>Recommended Assessments:</h3>";
+    data.forEach(item => {
+        output += `<p><b>${item.assessment_name}</b> (${item.level})</p>`;
+    });
+
+    document.getElementById("results").innerHTML = output;
+}
+</script>
+
+</body>
+</html>

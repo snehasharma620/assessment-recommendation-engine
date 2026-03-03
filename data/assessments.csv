@@ -1,0 +1,7 @@
+assessment_id,assessment_name,description,skills,level
+1,Python Coding Test,Evaluates Python programming and problem solving,python coding algorithms,intermediate
+2,SQL Test,Assesses database querying and SQL knowledge,sql database queries,entry
+3,Data Analysis Test,Measures ability to analyze and interpret data,python statistics data analysis,intermediate
+4,Numerical Reasoning,Tests quantitative and logical reasoning ability,math reasoning aptitude,entry
+5,Communication Skills Test,Evaluates verbal and written communication,communication english writing,entry
+6,Advanced Python Assessment,Tests advanced Python and OOP concepts,python oop advanced coding,advanced
