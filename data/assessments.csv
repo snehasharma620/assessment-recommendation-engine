@@ -1,7 +1,12 @@
-assessment_id,assessment_name,description,skills,level
-1,Python Coding Test,Evaluates Python programming and problem solving,python coding algorithms,intermediate
-2,SQL Test,Assesses database querying and SQL knowledge,sql database queries,entry
-3,Data Analysis Test,Measures ability to analyze and interpret data,python statistics data analysis,intermediate
-4,Numerical Reasoning,Tests quantitative and logical reasoning ability,math reasoning aptitude,entry
-5,Communication Skills Test,Evaluates verbal and written communication,communication english writing,entry
-6,Advanced Python Assessment,Tests advanced Python and OOP concepts,python oop advanced coding,advanced
+assessment_name,level,description
+SQL Test,beginner,Test SQL fundamentals and database concepts
+Advanced Python Assessment,advanced,Evaluate advanced Python programming skills
+Communication Skills Test,beginner,Measure verbal and written communication abilities
+Data Analysis Test,intermediate,Measures ability to analyze and interpret data
+Quantitative Aptitude Test,beginner,Tests quantitative and logical reasoning ability
+Machine Learning Assessment,advanced,Assess machine learning algorithms and models
+Java Programming Test,beginner,Test core Java programming fundamentals
+Advanced Java Assessment,advanced,Evaluate OOP collections multithreading and Java concepts
+Java Developer Test,intermediate,Assess Java development and problem solving skills
+Web Development Assessment,intermediate,HTML CSS JavaScript and frontend development
+Data Science Assessment,advanced,Python pandas numpy machine learning and statistics
