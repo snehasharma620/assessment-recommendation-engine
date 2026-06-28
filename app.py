@@ -43,10 +43,11 @@ app.secret_key = "assessment_secret_key"
 # -----------------------------------------
 
 conn = mysql.connector.connect(
-    host="127.0.0.1",
+    host="reseau.proxy.rlwy.net",
+    port=23304,
     user="root",
-    password="Sneha@123",
-    database="assessment_db"
+    password="UmbuUHFEnqmeaTzDBGfuIadtSUuSLAjne",
+    database="railway"
 )
 
 cursor = conn.cursor()
