@@ -46,7 +46,7 @@ conn = mysql.connector.connect(
     host="reseau.proxy.rlwy.net",
     port=23304,
     user="root",
-    password="UmbuUHFEnqmeaTzDBGfuIadtSUuSLAjne",
+    password="UmbUHFEnqmeaTzDBgfuIadtSUuSLAjne",
     database="railway"
 )
 
